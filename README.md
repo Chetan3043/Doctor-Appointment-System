@@ -93,7 +93,7 @@ Open the URL shown in the terminal (usually `http://localhost:5173`).
 
   ```json
   {
-    "patientName": "John Doe",
+    "patientName": "D Verma",
     "doctorId": "<doctor ObjectId>",
     "date": "2025-12-03",
     "time": "10:30"
