@@ -1,4 +1,4 @@
-## Online Appointment Management Portal (Mini Version)
+## Doctor Appointment Management Portal (Mini Version)
 
 MERN mini-project for managing doctor appointments with separate `client` and `server` folders.
 
